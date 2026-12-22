@@ -1,5 +1,5 @@
 
-name: Build Highway Car Racer APK
+name: AKASH APK
 
 on:
   workflow_dispatch:
